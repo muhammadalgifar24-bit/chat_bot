@@ -1,0 +1,22 @@
+[
+{
+"nama":"Jam Gadang",
+"deskripsi":"Jam Gadang merupakan ikon Kota Bukittinggi dan salah satu landmark paling terkenal di Sumatera Barat.",
+"foto":"images/jamgadang.jpg",
+"maps":"https://maps.google.com/?q=-0.3052,100.3692"
+},
+
+{
+"nama":"Danau Maninjau",
+"deskripsi":"Danau vulkanik yang terkenal dengan pemandangan alam yang indah dan Kelok 44.",
+"foto":"images/maninjau.jpg",
+"maps":"https://maps.google.com/?q=-0.3089,100.1975"
+},
+
+{
+"nama":"Pantai Air Manis",
+"deskripsi":"Pantai yang terkenal dengan legenda Malin Kundang.",
+"foto":"images/airmanis.jpg",
+"maps":"https://maps.google.com/?q=-0.9986,100.3575"
+}
+]
